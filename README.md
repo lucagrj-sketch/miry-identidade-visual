@@ -1,5 +1,7 @@
-# MIRY — Sabores da Amazônia
+# MIRY — Sabores da Amazônia · Identidade Visual
 
-Site-case da identidade visual da MIRY, sorveteria de sabores da Amazônia.
-Página única animada: conceito, os oito sabores interativos, sistema, aplicações, cardápio e campanha.
-Projeto de Lucas Rodrigues · Estúdio Fen. Case completo no Behance: https://www.behance.net/gallery/260173401
+Site do case MIRY: a marca apresentada passo a passo, uma ideia por tela.
+Fonte única de imagens: arquivos finais enviados por Lucas (2026-12-18).
+Logo só dentro das fotos aprovadas, nunca redesenhada.
+
+Lucas Rodrigues · Estúdio Fen
